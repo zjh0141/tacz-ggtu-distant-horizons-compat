@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "scopefix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["WorldRenderHookMixin", "ScopeLensAccessor", "ScopeLensSamplingMixin", "LensScreenSizeMixin", "ScopeFramePresentMixin", "RenderTargetStencilMixin", "OpticPipelineMixin"],
+  "injectors": {"defaultRequire": 1}
+}
+
+
+
+
